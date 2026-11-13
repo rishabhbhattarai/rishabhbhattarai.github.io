@@ -1,0 +1,22 @@
+{
+  "articles": [
+    {
+      "id": "article-001",
+      "title": "How a Data-Driven Approach Transformed My Personal Finances",
+      "url": "https://medium.com/@reticentrisb/how-a-data-driven-approach-transformed-my-personal-finances-d441b1a95b86",
+      "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/0*bGQ3mqxLibTusJYD",
+      "imageAlt": "How a Data-Driven Approach Transformed My Personal Finances",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "article-002",
+      "title": "How Data Quality Influences Business Intelligence & Decision-Making",
+      "url": "https://medium.com/@reticentrisb/how-data-quality-influences-business-intelligence-decision-making-226f2d43e2c1",
+      "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/0*zAqgw0kCzTYdJsyo",
+      "imageAlt": "How Data Quality Influences Business Intelligence & Decision-Making",
+      "visible": true,
+      "order": 1
+    }
+  ]
+}

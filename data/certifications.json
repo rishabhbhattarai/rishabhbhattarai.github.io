@@ -1,0 +1,118 @@
+{
+  "badges": [
+    {
+      "id": "badge-001",
+      "name": "Amplitude Foundations - Data Management",
+      "image": "https://images.credly.com/size/680x680/images/152d4ab0-c40d-4a79-b5c4-ae1a0a1bd44b/blob",
+      "visible": true,
+      "order": 8
+    },
+    {
+      "id": "badge-002",
+      "name": "Python Foundations for Data Analysis",
+      "image": "https://framerusercontent.com/images/Oovai4i2aGZRE6QnzyUzKnSA0.png",
+      "visible": true,
+      "order": 7
+    },
+    {
+      "id": "badge-003",
+      "name": "Data Privacy Fundamentals",
+      "image": "https://images.credly.com/size/340x340/images/95272ba4-d722-4e3c-8727-d3235c75e4d6/blob",
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": "badge-004",
+      "name": "Business Intelligence Analyst",
+      "image": "https://framerusercontent.com/images/TEsEzQ9UyorcDHeb7GT5qvmoidM.png",
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "badge-005",
+      "name": "Excel Specialist",
+      "image": "https://framerusercontent.com/images/fVpJ4xiE86MPa82USc4llndI.png",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "badge-006",
+      "name": "Google Data Analytics Professional Certificate",
+      "image": "https://images.credly.com/size/340x340/images/d41de2b7-cbc2-47ec-bcf1-ebecbe83872f/GCC_badge_DA_1000x1000.png",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "badge-007",
+      "name": "Fundamentals of Agile Project Management",
+      "image": "https://images.credly.com/size/340x340/images/2677386a-c65f-4d4d-89f2-5b0babbc77d2/KickoffAgileBadge.png",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "badge-008",
+      "name": "Project Management Essentials Certified (PMEC)™",
+      "image": "https://i0.wp.com/www.msicertified.com/wp-content/uploads/2021/10/PMEC.png?resize=150%2C150&ssl=1",
+      "visible": true,
+      "order": 1
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-001",
+      "name": "Data Visualization in Tableau",
+      "issuer": "DataCamp",
+      "visible": true,
+      "order": 8
+    },
+    {
+      "id": "cert-002",
+      "name": "Data Analysis And Business Intelligence With Microsoft Excel",
+      "issuer": "Udemy",
+      "visible": true,
+      "order": 7
+    },
+    {
+      "id": "cert-003",
+      "name": "Business Analysis & Process Management",
+      "issuer": "Coursera",
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": "cert-004",
+      "name": "Data Analysis in Google Sheets",
+      "issuer": "DataCamp",
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "cert-005",
+      "name": "The Complete Data Visualization Course with Python, R, Tableau, and Excel",
+      "issuer": "365 Data Science",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "cert-006",
+      "name": "Data Strategy",
+      "issuer": "365 Data Science",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "cert-007",
+      "name": "Exploratory Data Analysis in Excel",
+      "issuer": "upGrad",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "cert-008",
+      "name": "ISO 9001 Quality Management Systems Associate",
+      "issuer": "SkillFront",
+      "visible": true,
+      "order": 1
+    }
+  ]
+}
