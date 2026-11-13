@@ -1,34 +1,46 @@
-# Rishabh Bhattarai - Data Portfolio
+# Rishabh Bhattarai — Portfolio
 
+Data professional focused on analytics, visualization, and storytelling.
 
-## 🌟 About This Portfolio
+**Live site:** https://rishabhbhattarai.github.io/
 
-A responsive, modern portfolio website showcasing my data analytics projects, skills, and professional experience. Built with HTML5, CSS3, and JavaScript, featuring a clean design that highlights data visualization and storytelling capabilities.
+This repo hosts my personal portfolio, built with HTML, CSS, and vanilla
+JavaScript. All editable content — projects, certifications, skills, and
+articles — lives in the `data/` folder as JSON.
 
-## 🚀 Live Portfolio
+**Tools I work with:** Excel · Google Sheets · Tableau · Odoo · SharePoint
 
-[**View Live Portfolio**](https://rishabhbhattarai.github.io/)
-
-## 📊 Portfolio Sections
-
-- **Home**: Professional introduction with custom logo
-- **Featured Projects**: Interactive project gallery with filtering
-- **Badges & Certificates**: Professional certifications and achievements  
-- **Technical & Professional Skills**: Tools and competencies
-- **Articles & Insights**: Data-related writing and perspectives
-
-## 🛠️ Built With
-
-- **Frontend**: HTML5, CSS3, JavaScript
-- **Icons**: Bootstrap Icons
-- **Design**: Responsive web design
-- **Hosting**: GitHub Pages
-
-## 📈 Featured Skills
-
-- **Data Analysis**: SQL, Python, Excel, Google Sheets
-- **Visualization**: Tableau, Data Storytelling
-- **Tools**: Jupyter Notebooks, Odoo, SharePoint
-- **Professional**: Data Governance, Business Analysis, Project Management
+**Connect:** [LinkedIn](https://www.linkedin.com/in/rishabh-bhattarai/) · [Medium](https://medium.com/@reticentrisb) · [GitHub](https://github.com/rishabhbhattarai) · [Tableau Public](https://public.tableau.com/app/profile/rishabh.bhattarai)
 
 ---
+
+## Folder structure
+
+```
+/
+├── index.html                  # Page structure and section layout
+├── data/                       # All editable content (JSON)
+│   ├── projects.json
+│   ├── certifications.json
+│   ├── skills.json
+│   └── writing.json
+├── assets/
+│   ├── css/                    # Styles
+│   └── js/
+│       ├── main.js             # Template behaviour
+│       ├── content-loader.js   # JSON fetch + safe-render helpers
+│       ├── projects.js         # Renders projects grid + filters
+│       ├── certifications.js   # Renders badges + certificates
+│       ├── skills.js           # Renders tools + professional skills
+│       └── writing.js          # Renders article cards
+├── images/                     # Site images (logo, background)
+└── docs/
+    └── CONTENT_MANAGEMENT.md   # How to edit content
+```
+
+---
+
+**Stack:** HTML · CSS · Vanilla JS · JSON · GitHub Pages
+**Design:** Based on the [Prologue](https://html5up.net/prologue) template by [HTML5 UP](https://html5up.net/).
+
+Content is managed via JSON. See [docs/CONTENT_MANAGEMENT.md](docs/CONTENT_MANAGEMENT.md) for editing instructions.
