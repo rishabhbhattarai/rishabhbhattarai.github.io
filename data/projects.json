@@ -2,7 +2,6 @@
   "filters": [
     { "value": "all", "label": "All", "active": true },
     { "value": "excel", "label": "Excel" },
-    { "value": "google-sheets", "label": "Google Sheets" },
     { "value": "tableau", "label": "Tableau" },
     { "value": "python", "label": "Python" }
   ],
@@ -18,7 +17,7 @@
       "github": "https://github.com/rishabhbhattarai/exploring-world-cup-data",
       "live": "",
       "featured": false,
-      "visible": true,
+      "visible": false,
       "order": 12
     },
     {
@@ -32,7 +31,7 @@
       "github": "https://github.com/rishabhbhattarai/audible-data-cleaning-python",
       "live": "",
       "featured": false,
-      "visible": true,
+      "visible": false,
       "order": 11
     },
     {
@@ -74,7 +73,7 @@
       "github": "https://github.com/rishabhbhattarai/airbnb-listing-analysis",
       "live": "",
       "featured": false,
-      "visible": true,
+      "visible": false,
       "order": 8
     },
     {
@@ -102,7 +101,7 @@
       "github": "https://github.com/rishabhbhattarai/MoMA-art-explorer",
       "live": "",
       "featured": false,
-      "visible": true,
+      "visible": false,
       "order": 6
     },
     {
@@ -116,7 +115,7 @@
       "github": "https://github.com/rishabhbhattarai/automated-stock-tracker",
       "live": "",
       "featured": false,
-      "visible": true,
+      "visible": false,
       "order": 5
     },
     {

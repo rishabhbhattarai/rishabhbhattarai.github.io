@@ -26,14 +26,14 @@
       "name": "Python",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Python.svg/960px-Python.svg.png",
       "height": "50px",
-      "visible": true
+      "visible": false
     },
     {
       "id": "tool-005",
       "name": "Jupyter Notebook",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Jupyter_logo.svg/120px-Jupyter_logo.svg.png?_=20190118024747",
       "height": "50px",
-      "visible": true
+      "visible": false
     },
     {
       "id": "tool-006",
